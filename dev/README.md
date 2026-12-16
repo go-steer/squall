@@ -71,7 +71,7 @@ touching any YAML.
 to `main` and every PR. Branch protection on `main` requires:
 
 - `ci`
-- `review-gate`
+- `review-gate / adversarial review`
 - `agent-attribution`
 
 ## License headers
